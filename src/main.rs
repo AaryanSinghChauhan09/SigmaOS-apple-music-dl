@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-apple-music-dl — CLI over the AppleMusicDl entity store.
 //!
 //! Commands per entity (track (Track), download (Download)):

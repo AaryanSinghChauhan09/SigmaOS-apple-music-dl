@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-apple-music-dl: Apple Music downloader model.
 //!
 //! Real implementation: tracks, downloads, validation.
