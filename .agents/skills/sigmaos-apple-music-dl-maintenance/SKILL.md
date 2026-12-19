@@ -1,6 +1,6 @@
 ---
 name: sigmaos-apple-music-dl-maintenance
-description: Maintain SigmaOS-apple-music-dl (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-apple-music-dl (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-apple-music-dl Maintenance & Parity Skill
