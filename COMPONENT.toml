@@ -3,7 +3,7 @@ name = "SigmaOS-apple-music-dl"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Apple Music downloader model"
 upstream = []
 
 [contract]

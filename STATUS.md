@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Apple Music downloader model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-apple-music-dl` · Version `0.1.0` · Kind `media_player` · Category `Multimedia`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

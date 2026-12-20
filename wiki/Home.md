@@ -1,6 +1,6 @@
 # SigmaOS-apple-music-dl
 
-No GitHub description is set; component scope remains unclassified.
+Apple Music downloader model.
 
 ## Overview
 
