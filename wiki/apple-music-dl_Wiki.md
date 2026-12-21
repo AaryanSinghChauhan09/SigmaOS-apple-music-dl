@@ -1,6 +1,6 @@
 # SigmaOS-apple-music-dl Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Apple Music downloader model
 
 ## Component contract
 
