@@ -3,7 +3,7 @@ name = "SigmaOS-apple-music-dl"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component - part of multi-repository architecture"
+description = "Apple Music downloader model"
 
 [lib]
 name = "apple_music_dl"
