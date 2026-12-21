@@ -7,7 +7,7 @@ description = "Apple Music downloader model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-apple-music-dl"]
 depends_on = []
 
 [maturity]
