@@ -4,7 +4,7 @@ Apple Music downloader model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-apple-music-dl`
 - **Maturity:** Implemented
 - **Language:** rust
 
